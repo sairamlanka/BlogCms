@@ -1,0 +1,17 @@
+server:
+  port: 8080
+
+spring:
+  application:
+    name: blog-cms
+
+  profiles:
+    active: dev   # default profile (can be overridden at runtime)
+
+  jpa:
+    open-in-view: false
+    show-sql: true
+
+logging:
+  level:
+    root: INFO
